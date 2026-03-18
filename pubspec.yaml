@@ -1,12 +1,10 @@
 name: provider_counter
-description: >
-  The starter Flutter application, but using Provider to manage state.
+description: The starter Flutter application, but using Provider to manage state.
 publish_to: none
 version: 1.0.0
-resolution: workspace
 
 environment:
-  sdk: ^3.9.0-0
+  sdk: ">=3.5.0 <4.0.0"
 
 dependencies:
   flutter:
@@ -19,9 +17,9 @@ dependencies:
       path: plugins/window_size
 
 dev_dependencies:
-  analysis_defaults:
-    path: ../analysis_defaults
+  flutter_lints: ^5.0.0
   flutter_test:
     sdk: flutter
+
 flutter:
   uses-material-design: true
