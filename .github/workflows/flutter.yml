@@ -12,7 +12,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: boilerplate
+        working-directory: buzzerbeater
 
     steps:
       - uses: actions/checkout@v4
